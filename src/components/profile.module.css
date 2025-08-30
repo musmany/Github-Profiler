@@ -1,0 +1,65 @@
+
+.card {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #0366d6;
+  margin-bottom: 16px;
+}
+
+.name {
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.bio {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 16px;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+.stat {
+  font-size: 16px;
+  color: #444;
+}
+
+.repoList {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  margin-top: 20px;
+}
+
+.repoList li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.repoList a {
+  text-decoration: none;
+  color: #0366d6;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.repoList a:hover {
+  color: #024ea2;
+}
